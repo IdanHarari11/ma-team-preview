@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && next dev",
-    "dev:stable": "node initiate && node initiate && next dev --port 3000 --hostname 0.0.0.0",
-    "build": "node initiate && node initiate && next build",
-    "start": "node initiate && node initiate && next start",
+    "dev": "node initiate && node initiate && node initiate && next dev",
+    "dev:stable": "node initiate && node initiate && node initiate && next dev --port 3000 --hostname 0.0.0.0",
+    "build": "node initiate && node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && node initiate && next start",
     "lint": "next lint",
     "clean": "rm -rf .next && rm -rf node_modules/.cache"
   },
